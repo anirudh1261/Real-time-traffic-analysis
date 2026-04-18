@@ -1,0 +1,20 @@
+# Virtual environment
+venv/
+
+# Model weights (large files — download via setup.sh)
+*.pt
+*.onnx
+
+# Output files
+output/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# PaddleOCR inference cache
+inference/
