@@ -1,4 +1,4 @@
-# 🚦 Real-Time Traffic Intelligence & Analysis
+# 🚦 Real-Time Traffic Intelligence & Analy
 > **Empowering Smart Cities with AI-Driven Traffic Insights**
 
 Created with ❤️ by **Anirudh** (SR University)
