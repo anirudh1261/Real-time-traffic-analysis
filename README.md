@@ -27,7 +27,7 @@ Created with ❤️ by **Anirudh** (SR University )
 
 ## 🛠️ Quick Start (Windows)
 
-### 1️⃣ Clone & Setup
+### 1️⃣ Clone & Set
 ```powershell
 # Create & Activate Virtual Environment
 python -m venv venv
